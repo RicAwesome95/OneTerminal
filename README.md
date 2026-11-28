@@ -1,6 +1,6 @@
 # OneTerminal
 
-Provincial bus seat booking with QR boarding: an Android app (Kotlin) by **Group 8 – DDR4-6600 CL30**
+Provincial bus seat booking with QR boarding: an Android app (Kotlin)
 
 ## What it does
 - Pick a terminal, a date and a trip, then choose your seats
