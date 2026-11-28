@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One trip in My trips -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:background="@drawable/bg_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="96dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp">
+        <TextView android:id="@+id/trip_month" style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NOV" />
+        <TextView android:id="@+id/trip_day" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="27" android:textSize="44sp" />
+        <TextView android:id="@+id/trip_weekday" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fri" android:textSize="16sp" />
+    </LinearLayout>
+
+    <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/ot_border" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="18dp">
+        <TextView android:id="@+id/trip_route" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ACBP → BAGUIO" android:textSize="24sp" />
+        <TextView android:id="@+id/trip_details" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="9:00 PM · Seat 12 · Deluxe" android:textSize="15sp" />
+        <TextView android:id="@+id/trip_operator" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bagwis Transit" android:textSize="15sp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <View android:id="@+id/trip_dot" android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/bg_btn_primary" />
+            <TextView android:id="@+id/trip_status" style="@style/OtText.Label" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" android:text="On the road" />
+            <TextView android:id="@+id/trip_bus" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bus 155" android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

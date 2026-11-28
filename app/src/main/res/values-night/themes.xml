@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OneTerminal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ot_accent</item>
+        <item name="colorPrimaryVariant">@color/ot_accent</item>
+        <item name="colorOnPrimary">@color/ot_on_accent</item>
+        <item name="colorSecondary">@color/ot_accent</item>
+        <item name="colorOnSecondary">@color/ot_on_accent</item>
+        <item name="colorAccent">@color/ot_accent</item>
+        <item name="android:colorBackground">@color/ot_background</item>
+        <item name="android:windowBackground">@color/ot_background</item>
+        <item name="android:statusBarColor">@color/ot_background</item>
+        <item name="android:navigationBarColor">@color/ot_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/ot_text</item>
+        <item name="android:textColorSecondary">@color/ot_text_secondary</item>
+        <item name="android:fontFamily">@font/figtree</item>
+        <item name="fontFamily">@font/figtree</item>
+    </style>
+
+    <!-- Text styles -->
+    <style name="OtText">
+        <item name="android:fontFamily">@font/figtree</item>
+        <item name="android:textColor">@color/ot_text</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="OtText.Secondary">
+        <item name="android:textColor">@color/ot_text_secondary</item>
+    </style>
+    <style name="OtText.Label">
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/ot_text_secondary</item>
+        <item name="android:fontFamily">@font/figtree_medium</item>
+    </style>
+    <style name="OtText.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/figtree_semibold</item>
+    </style>
+    <style name="OtText.Headline">
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="OtText.Display">
+        <item name="android:textSize">44sp</item>
+        <item name="android:lineSpacingMultiplier">0.95</item>
+    </style>
+    <style name="OtText.Value">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/figtree_semibold</item>
+    </style>
+    <style name="OtText.Mono">
+        <item name="android:fontFamily">@font/jetbrains_mono_medium</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <!-- Buttons (TextView-based so the colors are never overridden by the theme) -->
+    <style name="OtButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">54dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/bg_btn_primary</item>
+        <item name="android:textColor">@color/ot_on_accent</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">@font/figtree_medium</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="OtButton.Outline">
+        <item name="android:background">@drawable/bg_btn_outline</item>
+        <item name="android:textColor">@color/ot_accent</item>
+    </style>
+</resources>

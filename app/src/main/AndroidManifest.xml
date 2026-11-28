@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Lab Activity 6: map tiles (OpenStreetMap) and the openrouteservice API need internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- OneTerminalApp loads saved bookings and the light/dark setting when the app starts -->
+    <application
+        android:name=".OneTerminalApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OneTerminal">
+
+        <!-- Launcher screen: Terminals (home). exported="true" is required
+             because it has the MAIN/LAUNCHER intent filter. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Screens opened only from inside the app with explicit Intents -->
+        <activity android:name=".TerminalActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".SeatsActivity" android:exported="false" android:parentActivityName=".TerminalActivity" />
+        <activity android:name=".CheckoutActivity" android:exported="false" android:parentActivityName=".SeatsActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".PaymentActivity" android:exported="false" android:parentActivityName=".CheckoutActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TicketActivity" android:exported="false" android:parentActivityName=".TripsActivity" />
+        <activity android:name=".TripsActivity" android:exported="false" />
+        <activity android:name=".TrackActivity" android:exported="false" />
+    </application>
+</manifest>

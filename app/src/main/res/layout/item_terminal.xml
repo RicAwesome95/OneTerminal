@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One terminal card on Home -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="14dp"
+    android:background="@drawable/bg_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/term_code"
+                style="@style/OtText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PITX"
+                android:textSize="38sp" />
+            <TextView
+                android:id="@+id/term_routes"
+                style="@style/OtText.Label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:text="5 routes" />
+            <ImageView
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_round_soft"
+                android:contentDescription="Open terminal"
+                android:padding="10dp"
+                android:src="@drawable/ic_chevron_right"
+                android:tint="@color/ot_accent" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/term_name"
+            style="@style/OtText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Terminal name"
+            android:textSize="18sp" />
+        <TextView
+            android:id="@+id/term_area"
+            style="@style/OtText.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Area"
+            android:textSize="16sp" />
+        <TextView
+            android:id="@+id/term_line"
+            style="@style/OtText.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:drawableStart="@drawable/ic_clock"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/ot_text_secondary"
+            android:gravity="center_vertical"
+            android:text="Counter line right now: about 45 min"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/ot_border" />
+
+    <TextView
+        android:id="@+id/term_next"
+        style="@style/OtText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableStart="@drawable/ic_bus"
+        android:drawablePadding="12dp"
+        android:drawableTint="@color/ot_accent"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="14dp"
+        android:text="Next: 9:00 PM to Baguio"
+        android:textSize="16sp" />
+</LinearLayout>

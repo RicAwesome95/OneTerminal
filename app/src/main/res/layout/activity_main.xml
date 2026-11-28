@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home (Terminals) screen -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ot_background"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_toolbar" />
+
+    <ScrollView
+        android:id="@+id/home_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/tv_greeting"
+                style="@style/OtText.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Magandang araw, John Mark"
+                android:textSize="19sp" />
+
+            <TextView
+                style="@style/OtText.Display"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="SKIP THE PILA." />
+
+            <TextView
+                style="@style/OtText.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Book your bus seat before you reach the terminal, then board with a QR code."
+                android:textSize="17sp" />
+
+            <EditText
+                android:id="@+id/et_search"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/bg_input"
+                android:drawableStart="@drawable/ic_search"
+                android:drawablePadding="14dp"
+                android:drawableTint="@color/ot_text_secondary"
+                android:fontFamily="@font/figtree"
+                android:hint="Where to? Destination or terminal"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textColor="@color/ot_text"
+                android:textColorHint="@color/ot_text_secondary"
+                android:textSize="16sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:scrollbars="none">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView android:id="@+id/chip_all" android:layout_width="wrap_content" android:layout_height="48dp" android:background="@drawable/bg_chip" android:gravity="center" android:paddingStart="20dp" android:paddingEnd="20dp" android:text="All" android:textColor="@color/chip_text" android:textSize="15sp" android:fontFamily="@font/figtree_medium" />
+                    <TextView android:id="@+id/chip_metro" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginStart="8dp" android:background="@drawable/bg_chip" android:gravity="center" android:paddingStart="18dp" android:paddingEnd="18dp" android:text="Metro Manila" android:textColor="@color/chip_text" android:textSize="15sp" android:fontFamily="@font/figtree_medium" />
+                    <TextView android:id="@+id/chip_visayas" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginStart="8dp" android:background="@drawable/bg_chip" android:gravity="center" android:paddingStart="18dp" android:paddingEnd="18dp" android:text="Visayas" android:textColor="@color/chip_text" android:textSize="15sp" android:fontFamily="@font/figtree_medium" />
+                    <TextView android:id="@+id/chip_mindanao" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginStart="8dp" android:background="@drawable/bg_chip" android:gravity="center" android:paddingStart="18dp" android:paddingEnd="18dp" android:text="Mindanao" android:textColor="@color/chip_text" android:textSize="15sp" android:fontFamily="@font/figtree_medium" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Trip on the road -->
+            <LinearLayout
+                android:id="@+id/card_active"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_card_accent"
+                android:clickable="true"
+                android:focusable="true"
+                android:orientation="vertical"
+                android:padding="20dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <View
+                        android:layout_width="10dp"
+                        android:layout_height="10dp"
+                        android:background="@drawable/bg_btn_primary"
+                        android:backgroundTint="@color/ot_success" />
+                    <TextView
+                        style="@style/OtText.Label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:text="On the road"
+                        android:textColor="@color/ot_text" />
+                    <TextView
+                        android:id="@+id/tv_active_seat"
+                        style="@style/OtText.Secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Seat 12 · Deluxe" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/tv_active_route"
+                    style="@style/OtText.Headline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="ACBP → BAGUIO"
+                    android:textSize="34sp" />
+                <ProgressBar
+                    android:id="@+id/progress_active"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:layout_marginTop="14dp"
+                    android:max="100"
+                    android:progressDrawable="@drawable/progress_bar" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:id="@+id/tv_active_times"
+                        style="@style/OtText.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Departed 9:00 PM · ETA 2:00 AM" />
+                    <TextView
+                        android:id="@+id/link_track_bus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableEnd="@drawable/ic_chevron_right"
+                        android:drawableTint="@color/ot_accent"
+                        android:fontFamily="@font/figtree_medium"
+                        android:gravity="center_vertical"
+                        android:padding="4dp"
+                        android:text="Track bus"
+                        android:textColor="@color/ot_accent"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/OtText.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:text="Quick actions" />
+
+            <LinearLayout
+                android:id="@+id/quick_actions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal" />
+
+            <!-- Stats -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:paddingTop="20dp"
+                android:paddingBottom="20dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <TextView android:id="@+id/tv_stat_upcoming" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:textSize="40sp" />
+                    <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Upcoming" />
+                </LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/ot_border" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <TextView android:id="@+id/tv_stat_taken" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:textSize="40sp" />
+                    <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Trips taken" />
+                </LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/ot_border" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <TextView android:id="@+id/tv_stat_hours" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3.0" android:textColor="@color/ot_accent" android:textSize="40sp" />
+                    <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hours saved" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lbl_terminals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:orientation="horizontal">
+                <TextView
+                    style="@style/OtText.Label"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Terminals" />
+                <TextView
+                    android:id="@+id/tv_terminal_count"
+                    style="@style/OtText.Secondary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5 of 5"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/terminals_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/empty_state"
+                style="@style/OtText.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card"
+                android:gravity="center"
+                android:padding="28dp"
+                android:text="No terminals match your search."
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_bottom_nav" />
+</LinearLayout>

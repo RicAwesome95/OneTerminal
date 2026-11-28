@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- E-ticket -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ot_background"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:id="@+id/tk_operator"
+                            style="@style/OtText.Label"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Bagwis Transit · Deluxe"
+                            android:textColor="@color/ot_accent" />
+                        <TextView
+                            android:id="@+id/tk_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_pill_success"
+                            android:fontFamily="@font/figtree_medium"
+                            android:paddingStart="10dp"
+                            android:paddingTop="4dp"
+                            android:paddingEnd="10dp"
+                            android:paddingBottom="4dp"
+                            android:text="On the road"
+                            android:textColor="@color/ot_success"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:id="@+id/tk_origin" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ACBP" android:textSize="36sp" />
+                            <TextView android:id="@+id/tk_depart" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Departs 9:00 PM" android:textSize="15sp" />
+                        </LinearLayout>
+                        <ImageView android:layout_width="32dp" android:layout_height="32dp" android:contentDescription="@null" android:src="@drawable/ic_bus" android:tint="@color/ot_accent" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="end" android:orientation="vertical">
+                            <TextView android:id="@+id/tk_dest" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="end" android:maxLines="2" android:text="BAGUIO" android:textSize="36sp" />
+                            <TextView android:id="@+id/tk_arrive" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Arrives about 2:00 AM" android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Details grid -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date" />
+                            <TextView android:id="@+id/tk_date" style="@style/OtText.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fri, Nov 27" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gate / Bay" />
+                            <TextView android:id="@+id/tk_gate" style="@style/OtText.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bay 16" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Seats" />
+                            <TextView android:id="@+id/tk_seats" style="@style/OtText.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Passengers" />
+                            <TextView android:id="@+id/tk_pax" style="@style/OtText.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1 passenger" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bus" />
+                            <TextView android:id="@+id/tk_bus" style="@style/OtText.Mono" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bus 155" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Plate" />
+                            <TextView android:id="@+id/tk_plate" style="@style/OtText.Mono" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EEM 2000" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Paid" />
+                            <TextView android:id="@+id/tk_paid" style="@style/OtText.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₱905" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView style="@style/OtText.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Paid with" />
+                            <TextView android:id="@+id/tk_paid_with" style="@style/OtText.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QR Ph" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="3dp"
+                    android:background="@drawable/line_dashed"
+                    android:layerType="software" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+                    <ImageView
+                        android:id="@+id/tk_qr"
+                        android:layout_width="224dp"
+                        android:layout_height="224dp"
+                        android:layout_marginTop="8dp"
+                        android:contentDescription="Boarding QR code" />
+                    <TextView android:id="@+id/tk_code" style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="OT-7KQ2MX" android:textSize="28sp" />
+                    <TextView style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="Be at the gate 30 minutes before departure.\nBoarding closes 15 minutes before." android:textSize="15sp" />
+                    <TextView
+                        android:id="@+id/tk_discount"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/bg_pill_soft"
+                        android:drawableStart="@drawable/ic_info"
+                        android:drawablePadding="10dp"
+                        android:drawableTint="@color/ot_priority"
+                        android:fontFamily="@font/figtree"
+                        android:padding="14dp"
+                        android:text="Discounted fare: bring your student, senior or PWD ID. The conductor checks it at boarding."
+                        android:textColor="@color/ot_text"
+                        android:textSize="14sp"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btn_track"
+                style="@style/OtButton"
+                android:layout_marginTop="18dp"
+                android:text="Track bus" />
+
+            <LinearLayout
+                android:id="@+id/row_calendar_share"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+                <TextView android:id="@+id/btn_calendar" style="@style/OtButton.Outline" android:layout_width="0dp" android:layout_weight="1" android:text="Add to calendar" />
+                <TextView android:id="@+id/btn_share" style="@style/OtButton.Outline" android:layout_width="0dp" android:layout_marginStart="10dp" android:layout_weight="1" android:text="Share" />
+            </LinearLayout>
+
+            <!-- Rating (past trips) -->
+            <LinearLayout
+                android:id="@+id/card_rating"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:visibility="gone">
+                <TextView style="@style/OtText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="How was your trip?" android:textSize="20sp" />
+                <LinearLayout
+                    android:id="@+id/stars"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal" />
+                <TextView android:id="@+id/tk_rating_text" style="@style/OtText.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Tap a star to rate" android:textSize="14sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btn_book_another"
+                style="@style/OtButton.Outline"
+                android:layout_marginTop="12dp"
+                android:text="Book another trip" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_bottom_nav" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lab 6: real OpenStreetMap map (osmdroid). The route comes from the openrouteservice API. -->
+<org.osmdroid.views.MapView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/map"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ot_background">#FF18191B</color>
+    <color name="ot_surface">#FF212326</color>
+    <color name="ot_text">#FFEEF1F5</color>
+    <color name="ot_text_secondary">#FFA3AAB5</color>
+    <color name="ot_border">#FF33363B</color>
+    <color name="ot_accent">#FFA8C7FA</color>
+    <color name="ot_accent_soft">#FF26324A</color>
+    <color name="ot_on_accent">#FF0C1A2E</color>
+    <color name="ot_success">#FF86EFAC</color>
+    <color name="ot_success_soft">#FF1F3326</color>
+    <color name="ot_warning">#FFFCD34D</color>
+    <color name="ot_warning_soft">#FF3A2F1A</color>
+    <color name="ot_danger">#FFFCA5A5</color>
+    <color name="ot_priority">#FFC4B5FD</color>
+    <color name="ot_priority_soft">#FF2E2843</color>
+    <color name="ot_seat_taken">#FF33363B</color>
+    <color name="ot_map_land">#FF1D1F22</color>
+</resources>
