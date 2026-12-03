@@ -109,7 +109,15 @@ class TrackActivity : TrackBaseActivity() {
         map.overlays.add(CopyrightOverlay(this))
 
         // Dark mode: invert the map tiles so the map is dark too
-        if (isNight()) map.overlayManager.tilesOverlay.setColorFilter(TilesOverlay.INVERTED_COLORS)
+        if (isNight()) {
+            val invert = android.graphics.ColorMatrix(floatArrayOf(
+                -1f, 0f, 0f, 0f, 255f,
+                0f, -1f, 0f, 0f, 255f,
+                0f, 0f, -1f, 0f, 255f,
+                0f, 0f, 0f, 1f, 0f
+            ))
+            map.overlayManager.tilesOverlay.setColorFilter(android.graphics.ColorMatrixColorFilter(invert))
+        }
 
         // The map is inside a ScrollView: let the map keep its own drag gestures
         map.setOnTouchListener { v, event ->

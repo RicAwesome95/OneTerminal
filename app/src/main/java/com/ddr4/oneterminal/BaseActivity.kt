@@ -48,6 +48,7 @@ abstract class BaseActivity : AppCompatActivity() {
     }
 
     /** Bottom bar: each tab opens its screen with an explicit Intent. */
+    @Suppress("DEPRECATION")
     protected fun setupBottomNav(current: Int) {
         currentTab = current
         val tabs = mapOf(
